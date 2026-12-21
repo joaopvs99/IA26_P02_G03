@@ -19,7 +19,8 @@
 
 | Notebook | Conteúdo | Estado |
 | :--- | :--- | :--- |
-| `01_eda.ipynb` | Análise exploratória dos dados e objetivos de negócio | Entrega preliminar |
+| `01_eda.ipynb` | Análise exploratória dos dados e objetivos de negócio | Concluído |
+| `preparation.py` | Limpeza de dados comum aos notebooks 02–04 | Concluído |
 | `02_classify.ipynb` | Classificação do escalão de preço com árvore de decisão | Por fazer |
 | `03_clusters.ipynb` | Segmentação de imóveis com K-Means | Por fazer |
 | `04_assoc_rules.ipynb` | Regras de associação com Apriori | Por fazer |
@@ -34,4 +35,6 @@ A descrição completa está na secção 9 do `01_eda.ipynb`.
 
 ## Como correr
 
-Abrir o notebook no Google Colab ou no Jupyter e executar todas as células. O dataset é descarregado automaticamente com `kagglehub`.
+Abrir o notebook no Google Colab ou no Jupyter e executar todas as células. O dataset (versão 158) está incluído no repositório como `portugal_listinigs.csv`. Se o ficheiro não estiver na pasta, é descarregada do Kaggle a versão mais recente, com `kagglehub`.
+
+Os notebooks 02, 03 e 04 usam o ficheiro `preparation.py`, que tem de estar na mesma pasta. No Google Colab, é preciso carregá-lo primeiro (ícone de pasta → *Upload*).
