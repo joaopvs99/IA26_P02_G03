@@ -19,7 +19,8 @@
 
 | Notebook | Conteúdo | Estado |
 | :--- | :--- | :--- |
-| `01_eda.ipynb` | Análise exploratória dos dados e objetivos de negócio | Concluído |
+| `00_projeto02.ipynb` | Introdução, objetivos e conclusões do projeto | Em curso |
+| `01_eda.ipynb` | Análise exploratória dos dados | Concluído |
 | `preparation.py` | Limpeza de dados comum aos notebooks 02–04 | Concluído |
 | `02_classify.ipynb` | Classificação do escalão de preço com árvore de decisão | Por fazer |
 | `03_clusters.ipynb` | Segmentação de imóveis com K-Means | Por fazer |
@@ -31,7 +32,7 @@
 - **Clustering:** dividir o mercado em segmentos de imóveis semelhantes para identificar públicos-alvo e imóveis comparáveis.
 - **Regras de associação:** descobrir que características aparecem juntas e quais estão associadas a preços altos ou baixos.
 
-A descrição completa está na secção 9 do `01_eda.ipynb`.
+A descrição completa está no `00_projeto02.ipynb`.
 
 ## Como correr
 
